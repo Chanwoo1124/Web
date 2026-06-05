@@ -1,4 +1,4 @@
-<?php
+ㅌㅌㅌㅋㅌ<?php
 // --- DB 연결 ---
 // PDO(PHP Data Objects)를 사용하여 MySQL에 접속한다.
 // 'host=db'에서 'db'는 docker-compose.yml에 정의된 서비스 이름이다.

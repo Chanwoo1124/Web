@@ -1,0 +1,15 @@
+# 이미지를 만들 때 필요 한 것들
+# FROM : 외부에 있는 이미지 가지고 옴
+# COPY : file 을 복사 할 때
+# RUN :  pip install 같이 설치하는것
+# 이런 작업들을 하면 레이어가 한층씩 쌓임 레이어가 쌓이기 때문에 && 이거를사용하면 명령어 한번사용하고 다음에 옆에줄 사용됨
+# echo "hello world" > a.txt && echo "hi" > b.txt 이렇게 작성시 왼쪽 작업 실행 후 오른쪽 작업 실행 함.
+
+
+
+FROM python:3.12-slim
+# 작업할 디폴드 폴더
+WORKDIR /app
+COPY ./requirements.txt .
+RUN pip install --no -cache-dir -r requirements.txt
+COPY . .
